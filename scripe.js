@@ -21,3 +21,4 @@ let x = 5 ;
 let y = 2 ;
 
 console.log(x ** y) ; //5 power 2
+console.log(parseInt('sarah 4')) ;

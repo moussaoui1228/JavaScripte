@@ -52,3 +52,9 @@ typeof +'5' is a number
 we can  do +'ahmed' and give NaN which is  number
 +false and +null give 0 
 
+--- other way to convert 
+Number('4') gives 4
+parseInt('4 sarah') ; gives 4 (only int)
+parseInt(' sarah 4') ; gives NaN 
+parseFloat('4.5') ; givs 4.5
+
