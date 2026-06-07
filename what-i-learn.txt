@@ -39,3 +39,6 @@ var x = 20 ;
 //not possible 
 let x = 10 ;
 let x = 20 ;
+
+---concatination 
+we  use the backtickes in order to concatinate the variables and the message in one line and that using the ${} for the variable

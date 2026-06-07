@@ -1,6 +1,6 @@
 document.write("hello world") ;
 console.log("hello world !") ; 
-window.alert("sarah !");
+//window.alert("sarah !");
 
 /* what i learned 
 ---the object window to take controle of the browser 
@@ -10,3 +10,8 @@ once we use the alert everything in the html goes
 
 ---the document to controle the html page 
 */
+
+let age = 20 ;
+let name = "sarah"
+
+console.log (`hello my name is ${name} and my age is ${age} years old `) ;
