@@ -58,3 +58,11 @@ parseInt('4 sarah') ; gives 4 (only int)
 parseInt(' sarah 4') ; gives NaN 
 parseFloat('4.5') ; givs 4.5
 
+---javascripte is an oop language everything is an object has methods and atributes
+
+
+---the Math object ( it is more for those how need it in math)
+Math.abs(-5) --> 5 valeur absolue
+Math.squar() 
+Math.round()
+and a lot of useful methods 
