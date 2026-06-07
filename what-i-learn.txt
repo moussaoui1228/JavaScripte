@@ -17,4 +17,25 @@ Undefined (the varoable deoes not exist )
 --non primitive (this one are advanced)
 
 
+---variables
+there three ways to declare a variable 
+   var const let 
+
+the differnce :
+
+-var x ; //i reserved place in the memory
+note : in ls no need to declare the data type not as c language  
+
+-const is unchangeable can not change the value unlike var let 
+and you must initialize it immediatly unlike the let and the var 
  
+
+- var VS let these two are almost te same only for the scope and for the let can not redeclare a variable: 
+
+ex : 
+//this is possible 
+var x = 10 ;
+var x = 20 ;
+//not possible 
+let x = 10 ;
+let x = 20 ;
