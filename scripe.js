@@ -15,3 +15,9 @@ let age = 20 ;
 let name = "sarah"
 
 console.log (`hello my name is ${name} and my age is ${age} years old `) ;
+
+
+let x = 5 ;
+let y = 2 ;
+
+console.log(x ** y) ; //5 power 2
