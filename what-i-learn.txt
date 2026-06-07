@@ -11,8 +11,8 @@ once we use the alert everything in the html goes
 --primitive (what we use )
 String 
 Number (intger float double ll this are called number )Boolean 
-null
-Undefined
+null (this is an object and that considerd as a bug in js )
+Undefined (the varoable deoes not exist )
 
 --non primitive (this one are advanced)
 
