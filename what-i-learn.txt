@@ -42,3 +42,13 @@ let x = 20 ;
 
 ---concatination 
 we  use the backtickes in order to concatinate the variables and the message in one line and that using the ${} for the variable
+
+
+---any operation in js gives a number even the NaN is typeof number an means not a number
+
+---to convert any type to a number just add the + at the begining (- it will be negative)
+
+typeof +'5' is a number
+we can  do +'ahmed' and give NaN which is  number
++false and +null give 0 
+
