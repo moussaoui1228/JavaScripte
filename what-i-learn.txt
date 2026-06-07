@@ -66,3 +66,6 @@ Math.abs(-5) --> 5 valeur absolue
 Math.squar() 
 Math.round()
 and a lot of useful methods 
+
+---get data from the user
+window.prompt() ;

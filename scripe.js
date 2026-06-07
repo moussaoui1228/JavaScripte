@@ -22,3 +22,9 @@ let y = 2 ;
 
 console.log(x ** y) ; //5 power 2
 console.log(parseInt('sarah 4')) ;
+
+
+// Zakah project 
+
+let zakah = window.prompt() ;
+console.log( zakah * 0.025 + " da") ;
