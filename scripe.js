@@ -41,7 +41,7 @@ let names = ['ali' , 'ahmed' , 'mazen'] ;
 let matrix = [[1 ,2 , 3 ] , [4 , 5 , 6] , [7 , 8 , 9]] ;
 console.log(matrix[0][0]) ; //first element of the matrix
 
-let useremail = prompt("enter your email :") ;
+let useremail = prompt("enter your email :") ;//get the data fron the user then store it in the variable
 let email = "moussaoui@gmail.com" ;
 console.log(useremail == email) ;
 
