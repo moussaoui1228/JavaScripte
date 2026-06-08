@@ -37,7 +37,7 @@ console.log(name.split('s')) ;
 
 //arrays 
 //let names = ['ali' , 'ahmed' , 'mazen'] ;
-//nested array
+//nested array (matrix)
 //let matrix = [[1 ,2 , 3 ] , [4 , 5 , 6] , [7 , 8 , 9]] ;
 //console.log(matrix[0][0]) ; //first element of the matrix
 
@@ -47,7 +47,8 @@ console.log(name.split('s')) ;
 
 
 //switch 
-let role = prompt("enter your role :");
+//let role = prompt("enter your role :");
+let role ;
 switch (role) {
     case 'admin' : document.write ("creat ; update ; delete") ;
     break ;
@@ -61,3 +62,20 @@ switch (role) {
     document.write(`hello ${role} !`) ;
 }
 
+//for loop 
+for (let i = 0 ; i < 3 ; i++ ) {
+    console.log(i) ;
+}
+
+
+//nested loop 
+let cars =["BMW" , "MERCEDES" , "TOYOTA"] ;
+let models = [2020 , 2021 , 2022] ;
+
+for(let i = 0 ; i < cars.length ; i++){
+    console.log("car :" + cars[i]) ;
+    for (let j = 0 ; j < models.length ; j++){
+        console.log("model :" + models[j]) ;
+    }
+    console.log("____________") ;
+}
