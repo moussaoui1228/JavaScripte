@@ -69,7 +69,7 @@ for (let i = 0 ; i < 3 ; i++ ) {
 
 
 //nested loop 
-let cars =["BMW" , "MERCEDES" , "TOYOTA"] ;
+let cars =["BMW" ,20 , 12 , 11 , "MERCEDES" , "TOYOTA"] ;
 let models = [2020 , 2021 , 2022] ;
 
 for(let i = 0 ; i < cars.length ; i++){
@@ -78,4 +78,13 @@ for(let i = 0 ; i < cars.length ; i++){
         console.log("model :" + models[j]) ;
     }
     console.log("____________") ;
+}
+
+for (let i = 0 ; i < cars.length ; i++) {
+
+    if(typeof cars[i] == 'number'){
+        continue ; //skip
+    } else {
+        console.log(cars[i]) ;
+    }
 }

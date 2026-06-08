@@ -127,3 +127,13 @@ just remember while nesting the fisrt one goes first the other do not
 modern way for the if statement 
 condition ? 1st result : else this 
 we can effect a condition to a variable so this variable will store the resuly of the condition
+
+//loops
+we use break to stop at a value
+do {
+
+}while(condition) ;
+
+while (condition) {
+
+} ;
