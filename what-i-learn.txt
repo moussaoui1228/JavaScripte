@@ -118,3 +118,12 @@ to compare values and the datatype we use ===
 .trim() //to remove the spaces from the begginig and the end 
 .toApperCase /Lower ()
 prompt("") ; very useful function
+
+
+//if else statement 
+you are femelier with them
+just remember while nesting the fisrt one goes first the other do not 
+
+modern way for the if statement 
+condition ? 1st result : else this 
+we can effect a condition to a variable so this variable will store the resuly of the condition
