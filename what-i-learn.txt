@@ -88,3 +88,25 @@ to search inside a string
 .includes('' ; ) ; //true or false
 .startsWith('' , ) ;
 .endsWith('' , ) ;
+
+
+//arrays
+
+the same as the strings 
+using nested array we creat a matrix
+
+//operations on arrays
+
+.push() // to add at the end
+.unshift() // add at the starts
+.shift() // remove from the beggining and store it 
+.pop() // remove from the end and store it 
+.splice(startIndex , nbrOfElement , add , add) //remove and add element
+.slice(start , end ) //this onecreat a new copy 
+.indexOf( , )//there of ones just search
+.reverse() //to reverce the array element
+.sort() //to sort the array
+arr1 = arr1 + arr2 // to concatenate 
+arr1.concat(arr2) // better way to concatenate 
+arr1.join() /// from array to string
+

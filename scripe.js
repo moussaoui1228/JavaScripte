@@ -35,4 +35,10 @@ console.log(name.indexOf('a' , 2)); //the second a not the first one
 console.log(name.slice(0,2)) ; 
 console.log(name.split('s')) ;
 
+//arrays 
+let names = ['ali' , 'ahmed' , 'mazen'] ;
+//nested array
+let matrix = [[1 ,2 , 3 ] , [4 , 5 , 6] , [7 , 8 , 9]] ;
+console.log(matrix[0][0]) ; //first element of the matrix
+
 
