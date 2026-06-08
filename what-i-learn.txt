@@ -69,3 +69,6 @@ and a lot of useful methods
 
 ---get data from the user
 window.prompt() ;
+
+---Number to String 
+String(x) , x.toString() 
