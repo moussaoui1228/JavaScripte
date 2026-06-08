@@ -72,3 +72,19 @@ window.prompt() ;
 
 ---Number to String 
 String(x) , x.toString() 
+
+---Strings 
+they are sequence value means each one get stored speratly 
+that's why we can measure it's lenght (in short it is an array)
+
+these three cut a string 
+.slice( , ) //excepts the - number so it starts from the end 
+.substring( , ) // do not 
+.substr( , ) // includes the last index 
+
+to search inside a string 
+.indexOf('' , ) ;
+.lastIndexOf('' , ) ;
+.includes('' ; ) ; //true or false
+.startsWith('' , ) ;
+.endsWith('' , ) ;

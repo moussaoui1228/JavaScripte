@@ -4,7 +4,7 @@
 
 
 let age = 20 ;
-let name = "sarah"
+let name = "sarah "
 
 console.log (`hello my name is ${name} and my age is ${age} years old `) ;
 
@@ -26,5 +26,13 @@ console.log(typeof String(x)) ;
 console.log(typeof 7..toString()) ;
 console.log(typeof (7).toString()) ;
 
+//Strings
+console.log(name.repeat(2));
+console.log(name.length) ;
+console.log(name.charAt(10)) ; //get nothing
+console.log (name[10]) ;  //get undefined
+console.log(name.indexOf('a' , 2)); //the second a not the first one
+console.log(name.slice(0,2)) ; 
+console.log(name.split('s')) ;
 
 
