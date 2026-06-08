@@ -110,3 +110,11 @@ arr1 = arr1 + arr2 // to concatenate
 arr1.concat(arr2) // better way to concatenate 
 arr1.join() /// from array to string
 
+///comparaison 
+to compare values not the datatype we use ==
+to compare values and the datatype we use ===
+ 
+
+.trim() //to remove the spaces from the begginig and the end 
+.toApperCase /Lower ()
+prompt("") ; very useful function
