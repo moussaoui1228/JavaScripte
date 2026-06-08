@@ -36,13 +36,28 @@ console.log(name.slice(0,2)) ;
 console.log(name.split('s')) ;
 
 //arrays 
-let names = ['ali' , 'ahmed' , 'mazen'] ;
+//let names = ['ali' , 'ahmed' , 'mazen'] ;
 //nested array
-let matrix = [[1 ,2 , 3 ] , [4 , 5 , 6] , [7 , 8 , 9]] ;
-console.log(matrix[0][0]) ; //first element of the matrix
+//let matrix = [[1 ,2 , 3 ] , [4 , 5 , 6] , [7 , 8 , 9]] ;
+//console.log(matrix[0][0]) ; //first element of the matrix
 
-let useremail = prompt("enter your email :") ;//get the data fron the user then store it in the variable
-let email = "moussaoui@gmail.com" ;
-console.log(useremail == email) ;
+//let useremail = prompt("enter your email :") ;//get the data fron the user then store it in the variable
+//let email = "moussaoui@gmail.com" ;
+//console.log(useremail == email) ;
 
+
+//switch 
+let role = prompt("enter your role :");
+switch (role) {
+    case 'admin' : document.write ("creat ; update ; delete") ;
+    break ;
+    case "moderator" : 
+    document.write ("creat ; update") ;
+    break ;
+    case 'editor' : 
+    document.write ("update ") ;
+    break ;
+    default :
+    document.write(`hello ${role} !`) ;
+}
 
