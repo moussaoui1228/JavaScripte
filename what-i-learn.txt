@@ -163,3 +163,14 @@ let car = {
     title : 'BMW' ,
     color : 'white' ,
 }
+
+//this keyword
+-it referce to the main object of this this
+-if there is no object then it referce to the globale object which is the window object 
+
+"use strict" or the strict mode this does not tolerate any mistake in javascripte   
+
+//creat an object from an other one 
+
+let user2 = Object.create(user1) ; /*thzat actually creat a prototype of the user
+is like the child class that inherrit from it mother in oop */

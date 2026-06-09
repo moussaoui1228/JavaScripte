@@ -110,3 +110,18 @@ function calc ( ...arr) {
     console.log (result) ;
 }
 calc(1 , 2 , 3 , 1 , 1) ;
+
+//objects
+
+let user1 =  { 
+    name : 'sarah' ,
+    getName:function(){
+        return `hello ${user1.name}` ;
+    }
+}
+
+let user2 = Object.create(user1) ; 
+console.log(user2.name) ;
+user2.age = 30 ;
+console.log(user2.getName()) ;
+console.log(user2) ;
