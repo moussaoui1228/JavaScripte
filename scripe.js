@@ -125,3 +125,4 @@ console.log(user2.name) ;
 user2.age = 30 ;
 console.log(user2.getName()) ;
 console.log(user2) ;
+

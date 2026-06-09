@@ -174,3 +174,6 @@ let car = {
 
 let user2 = Object.create(user1) ; /*thzat actually creat a prototype of the user
 is like the child class that inherrit from it mother in oop */
+
+//to combine severale objects in one object 
+let a4 = Object.assign(a1,a2,a3) ;
