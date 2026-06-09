@@ -88,3 +88,14 @@ for (let i = 0 ; i < cars.length ; i++) {
         console.log(cars[i]) ;
     }
 }
+
+//functions
+function calcAge(age) {
+    let result = age * 365 ; //local variable 
+    return result ;
+}
+
+document.write("calculate your age in days") ;
+let agee = prompt('enter you age in years :') ;
+let days = calcAge(agee)  ;
+document.write('\nyour age in days is :' + days) ;

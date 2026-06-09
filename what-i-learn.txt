@@ -137,3 +137,7 @@ do {
 while (condition) {
 
 } ;
+
+
+///functions
+- it allow us to write code once and call it several times
