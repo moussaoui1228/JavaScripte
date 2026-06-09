@@ -156,3 +156,4 @@ there is ability that a function calls it self and that by puting it inide (the 
 
 -we can enter infinity of values as argument by usinfg an array in the parameter 
 
+- other type of functions called arrow function it is useful and you know it 
