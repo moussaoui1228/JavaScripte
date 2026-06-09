@@ -151,3 +151,8 @@ function declaration: it is every function starts with the key word function
 
 function explaination : it is a function in form 
 let hello = function () {return 1 ;}
+
+there is ability that a function calls it self and that by puting it inide (the function without a name) () ;
+
+-we can enter infinity of values as argument by usinfg an array in the parameter 
+
