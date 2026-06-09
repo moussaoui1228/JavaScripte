@@ -140,4 +140,14 @@ while (condition) {
 
 
 ///functions
-- it allow us to write code once and call it several times
+- it allows us to write code once and call it several times
+
+//hoisting
+the declaration of a variable get's up 
+so the var does the hoisting and let do not  
+functions does the hoisting we can call it before it declation (only the function declaration not the function explaination)
+
+function declaration: it is every function starts with the key word function 
+
+function explaination : it is a function in form 
+let hello = function () {return 1 ;}
