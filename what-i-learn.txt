@@ -172,7 +172,7 @@ let car = {
 
 //creat an object from an other one 
 
-let user2 = Object.create(user1) ; /*thzat actually creat a prototype of the user
+let user2 = Object.create(user1) ; /*that actually creat a prototype of the user
 is like the child class that inherrit from it mother in oop */
 
 //to combine severale objects in one object 
@@ -191,3 +191,8 @@ document.getElementsByClassName('head') //return an array
 --through a tag name 
 document.getElementsByTagName //returns an array
 
+---all abouve in one 
+document.querySelector ('h1') //exactly like css for a class .className for a id #idName
+but always the first element 
+so we use 
+document.queryselectorAll()[] //returns an array
