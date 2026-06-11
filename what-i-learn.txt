@@ -177,3 +177,17 @@ is like the child class that inherrit from it mother in oop */
 
 //to combine severale objects in one object 
 let a4 = Object.assign(a1,a2,a3) ;
+
+
+//DOM (document object modele)
+it to access to the html element through javascripte (id / class/ tag name ) similar to css
+
+-- throught an id 
+document.getElmentById('id name') ;
+
+--through class name
+document.getElementsByClassName('head') //return an array 
+
+--through a tag name 
+document.getElementsByTagName //returns an array
+
