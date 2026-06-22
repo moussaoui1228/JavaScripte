@@ -3,8 +3,8 @@
 //window.alert("sarah !");
 
 
-let age = 20 ;
 let name = "sarah "
+let age = 20 ;
 
 console.log (`hello my name is ${name} and my age is ${age} years old `) ;
 
@@ -102,7 +102,7 @@ document.write('\nyour age in days is :' + days) ;
 
 
 //infinity of arguments
-function calc ( ...arr) {
+function calc ( ...arr) { // an array we do not know it's length
     let result = 0 ;
     for (let i = 0 ; i < arr.length ; i++) {
         result = result + arr[i] ;
@@ -116,7 +116,7 @@ calc(1 , 2 , 3 , 1 , 1) ;
 let user1 =  { 
     name : 'sarah' ,
     getName:function(){
-        return `hello ${user1.name}` ;
+        return `hello ${user1.name}` ; //we can use this.name 
     }
 }
 

@@ -196,3 +196,11 @@ document.querySelector ('h1') //exactly like css for a class .className for a id
 but always the first element 
 so we use 
 document.queryselectorAll()[] //returns an array
+so in order to get to the firt element just do [0]
+
+we can store these array in a variable like so 
+let head = document.queryselectorAll('h1') ;
+
+also we can do :
+let body = document.body ;
+because the document is like the mother object and have inside it the tags as children 
