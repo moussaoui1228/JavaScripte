@@ -179,8 +179,8 @@ is like the child class that inherrit from it mother in oop */
 let a4 = Object.assign(a1,a2,a3) ;
 
 
-//DOM (document object modele)
-it to access to the html element through javascripte (id / class/ tag name ) similar to css
+//DOM (document object modele) with it we can build html with just css
+it to access to the html element through javascripte (id / class/ tag name ) similar to css 
 
 -- throught an id 
 document.getElmentById('id name') ;
@@ -232,3 +232,18 @@ let element = document.getElementById('second') ;
 console.log(element.previousElementSibling) ; //<p>first</p>
 console.log(element.nextElementSibling) ; //<p>third</p>
 if we did nextSibling we get anything next to it 
+
+//dom css style 
+container.innerText = 'hello world' ;  after this we get this 
+<div id="container"> hello world</div>
+
+-- to write css in js we follow this syntexe
+element.style.property = value ;
+container.style.backgroundColor = "red " ;
+container.style.color = "white" ;
+
+-- to remove the property 
+container.style.removeProperty('color') ;
+
+-- to add an attribute 
+container.style.setProperty('color' , 'blue') ;
