@@ -247,3 +247,10 @@ container.style.removeProperty('color') ;
 
 -- to add an attribute 
 container.style.setProperty('color' , 'blue') ;
+
+//creat element (whole html page with js)
+useful methods 
+.creatElement('h1') ;
+let head = document.creatElement('h1')
+.creatTetNode('hello sarah moussaoui') --to write a content
+.appedChild(head) -- get the head inside the variable choosen
