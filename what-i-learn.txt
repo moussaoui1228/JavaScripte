@@ -226,3 +226,9 @@ container.outerHTML is the whole div
 container.innerHTML  inside the div 
 -- with this we can controle the whole tag 
 container.outerHTML = '<p>hello sarah ! </p>' this cntrole the html we can controle the text with outerText
+
+//parent and siblings 
+let element = document.getElementById('second') ;
+console.log(element.previousElementSibling) ; //<p>first</p>
+console.log(element.nextElementSibling) ; //<p>third</p>
+if we did nextSibling we get anything next to it 
