@@ -127,7 +127,3 @@ console.log(user2.getName()) ;
 console.log(user2) ;
 
  
-//DOM 
-let head = document.querySelector('h1') ;
-head.style.color = 'red' ;
-console.log(head) ;

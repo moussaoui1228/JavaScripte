@@ -219,3 +219,10 @@ img.hasAttributes('scr') true or false
 -- all the attributes are in one array called attributes[] so we can get them 
 
 -- to remove an attribute img.removeAttribute('alt')
+
+
+// inner  /  outer html 
+container.outerHTML is the whole div 
+container.innerHTML  inside the div 
+-- with this we can controle the whole tag 
+container.outerHTML = '<p>hello sarah ! </p>' this cntrole the html we can controle the text with outerText
