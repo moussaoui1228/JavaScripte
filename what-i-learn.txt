@@ -204,3 +204,18 @@ let head = document.queryselectorAll('h1') ;
 also we can do :
 let body = document.body ;
 because the document is like the mother object and have inside it the tags as children 
+
+
+// with javascripte we can controle it's attributes (src / alt .. )
+
+ex : to access to an attribute  img.src /img.alt 
+
+-- we can set an attribute with = img.src='/img1' or with 
+img.setAttribute('src' , './img1') 
+
+-- we can check if an attribute existe or not 
+img.hasAttributes('scr') true or false
+
+-- all the attributes are in one array called attributes[] so we can get them 
+
+-- to remove an attribute img.removeAttribute('alt')
