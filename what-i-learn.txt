@@ -256,10 +256,24 @@ let head = document.creatElement('h1')
 .appedChild(head) -- get the head inside the variable choosen
 
 
-//eventes 
+//eventes intro
 it is what happens when you click on butto for exemple
 the synthyxe is 
 element.onevent
 
 the method .addEventListener allows us to run multiple events
 aso it detectes the error unlike the onclick it doesn't
+
+//other events
+//mouse events
+--onmouseup : only when you release the mouse on the button or the element in generale 
+
+--onmousedown : once the mouse is clicked in the button no need to wait to release it 
+
+--onmouseover : once the mouse is over the button
+
+--onmouseout : nce the mouse in out the button
+
+//keyboard events
+-- .onkeydown : since you are writing
+-- .onkeyup : until i finish writing
