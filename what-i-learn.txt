@@ -254,3 +254,12 @@ useful methods
 let head = document.creatElement('h1')
 .creatTetNode('hello sarah moussaoui') --to write a content
 .appedChild(head) -- get the head inside the variable choosen
+
+
+//eventes 
+it is what happens when you click on butto for exemple
+the synthyxe is 
+element.onevent
+
+the method .addEventListener allows us to run multiple events
+aso it detectes the error unlike the onclick it doesn't
