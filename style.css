@@ -1,0 +1,46 @@
+* {
+    margin : 0px ;
+}
+
+.container {
+    background: rgb(74, 42, 116);
+    color : white ;
+    width : 200px ;
+    height: 100vh;
+    padding : 25px ;
+    padding-left : 0px ;
+    padding-right : 0px ;
+    margin-top: 15px;
+    font-size: 20px ;
+}
+
+.container p {
+    padding : 8px ;
+    text-align: center;
+}
+
+button {
+    background: rgb(74, 42, 116);
+    color : white ;
+    border : none ;
+    width : 80px ;  
+    height: 35px; 
+    border-radius: 50px;
+    margin-top: 5px;
+    margin-left: 5px;
+    font-size: 17px ;
+
+}
+.container p:hover , button:hover{
+    background: black;
+    cursor: pointer;
+}
+
+#close{
+    position: absolute;
+    left : 215px ;
+}
+
+.hide {
+    display : none ;
+}
