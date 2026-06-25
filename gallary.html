@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="gallary.css">
+    <title>gallary</title>
+</head>
+<body>
+<h1>Gallary</h1>
+    <div class="gallary">
+
+        <div class="photos">
+            <img onclick="main.src = this.src" src="images/img1.jpg" alt="">
+            <img onclick="main.src = this.src" src="images/img2.jpg" alt="">
+            <img onclick="main.src = this.src" src="images/img3.jpg" alt="">
+            <img onclick="main.src = this.src" src="images/img4.jpg" alt="">
+        </div>
+
+        <div class="main">
+            <img src="images/img1.jpg" name="main" alt="">
+        </div>
+        <div class="photos">
+            <img onmouseenter="main.src = this.src" src="images/img1.jpg" alt="">
+            <img onmouseenter="main.src = this.src" src="images/img2.jpg" alt="">
+            <img onmouseenter="main.src = this.src" src="images/img3.jpg" alt="">
+            <img onmouseenter="main.src = this.src" src="images/img4.jpg" alt="">
+        </div>
+        
+
+
+    </div>
+
+    <script src ="gallary.js"></script>
+</body>
+</html>

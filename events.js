@@ -29,3 +29,4 @@ input.onblur= function(){
 onload = function() {
     document.body.style.background  = 'blue' ;
 }
+ 
