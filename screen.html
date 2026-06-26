@@ -4,10 +4,43 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+
+        div {
+            width: 100px;
+            height: 100px;
+            margin : 5px ;
+            cursor: pointer;
+        }
+
+        #red {
+            background: red;
+        }
+
+        #green {
+            background: green;
+        }
+
+        #yellow {
+            background: yellow;
+        }
+        #blue {
+            background: blue ;
+        }
+        #purple {
+            background: purple ;
+        }
+
+    </style>
 </head>
 <body>
-    <div id="hello">hello</div>
-    <input type="text">
+
+    <div onclick ="setColor(this.id) " id="red"></div>
+    <div onclick ="setColor(this.id) " id="green"></div>
+    <div onclick ="setColor(this.id) " id="blue"></div>
+    <div onclick ="setColor(this.id) " id="purple"></div>
+    <div onclick ="setColor(this.id) " id="yellow"></div>
+
     <script src ="screen.js"></script>
 </body>
 </html>

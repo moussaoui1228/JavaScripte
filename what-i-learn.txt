@@ -308,3 +308,24 @@ unlike the .replace can not go back and do not store the data
 //setTimeout : runs a function after a delay (only once) and can stop it with the clearTimeout
 
 --setInterval : repeats after a delay
+
+//localStorage (5MB - 10MB) and the sessionStorage (5MB)
+these two are a space storage like the USB the memory CD .. but in the browser 
+
+--we can load data store data and remove data from it  
+
+--localStorage.setItem("name" , "sarah") ; //stay foreven in the localstorage localStorage.setItem(string , string) ;
+
+since it always requires to be a string so we have a methode that convet anytype into string JSON.stringfy() ;
+
+--in order to get it back to it type we use 
+JSON.parse(localStorage.getItem('name')) ;
+
+--to read the keys exists  we use .key(0) ;
+--remove data by it key 
+localStorage.removeItem('name' ) ; 
+to remove everything we do 
+localStorage.clear ; 
+
+//the localeStorage and the sessi,Storage are identical in everything only in one thing 
+the localeStorage stores forever and the sessionStorage stores until you close the tab 
