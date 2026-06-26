@@ -283,4 +283,11 @@ aso it detectes the error unlike the onclick it doesn't
 
 it is how to talk to the browser -window object - 
  any veriable of type declaration is actually part of the window object that why the var allows hoisting unlike the const and the let 
- 
+
+
+//the scroll 
+window.scroll(x,y) ;
+window.scrollBy(x,y) ;// how far it goes 
+window.scrollWhy  
+window.onscroll //when you scroll on the window
+behavior : "smooth" //scrolls up smoothly
