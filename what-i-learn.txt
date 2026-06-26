@@ -291,3 +291,5 @@ window.scrollBy(x,y) ;// how far it goes
 window.scrollWhy  
 window.onscroll //when you scroll on the window
 behavior : "smooth" //scrolls up smoothly
+
+// window screen
