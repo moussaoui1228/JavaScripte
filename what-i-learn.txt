@@ -292,4 +292,15 @@ window.scrollWhy
 window.onscroll //when you scroll on the window
 behavior : "smooth" //scrolls up smoothly
 
-// window screen
+// window location (the URL) 
+https:// == the protocol 
+github.com == host name 
+/moussaoui1228 == the path name 
+
+and with window.location we can controle (but nit the protocol can nt change it ) this URL or it called also the href
+
+location.assign("https://github.com/") ; //it goes to this href and it can go back and it stores the data 
+unlike the .replace can not go back and do not store the data
+
+
+//window history to controle the back and the forward 
