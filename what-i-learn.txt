@@ -179,7 +179,7 @@ is like the child class that inherrit from it mother in oop */
 let a4 = Object.assign(a1,a2,a3) ;
 
 
-//DOM (document object modele) with it we can build html with just css
+//DOM (document object modele) with it we can build html with just css (it is how to talk to the document - the html page -)
 it to access to the html element through javascripte (id / class/ tag name ) similar to css 
 
 -- throught an id 
@@ -277,3 +277,10 @@ aso it detectes the error unlike the onclick it doesn't
 //keyboard events
 -- .onkeydown : since you are writing
 -- .onkeyup : until i finish writing
+
+
+// BOM (browser object model)
+
+it is how to talk to the browser -window object - 
+ any veriable of type declaration is actually part of the window object that why the var allows hoisting unlike the const and the let 
+ 
