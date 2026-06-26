@@ -304,3 +304,7 @@ unlike the .replace can not go back and do not store the data
 
 
 //window history to controle the back and the forward 
+
+//setTimeout : runs a function after a delay (only once) and can stop it with the clearTimeout
+
+--setInterval : repeats after a delay
