@@ -19,18 +19,18 @@
             <input placeholder ="title" type="text" id ="title">
 
             <div class="price">
-                <input type="number" id="price" placeholder="price">
-                <input type="number" id="taxes" placeholder="taxes">
-                <input type="number" id="ads" placeholder="ads">
-                <input type="number" id="discount" placeholder="discount">
+                <input type="number" id="price" placeholder="price" onkeyup="getTotale()">
+                <input type="number" id="taxes" placeholder="taxes" onkeyup="getTotale()">
+                <input type="number" id="ads" placeholder="ads" onkeyup="getTotale()">
+                <input type="number" id="discount" placeholder="discount" onkeyup="getTotale()">
 
-                <small id="total">1478</small>
+                <small id="total"></small>
             </div>
 
                 <div>
                     <input type="number" id="count" placeholder="count">
                     <input type="text" id="category" placeholder="category">
-                    <button id="submit">Creat</button>
+                    <button id="creat">Creat</button>
                 </div>
         </div>
 
@@ -115,5 +115,7 @@
 
         </div>
     </div>
+
+    <script src ='project.js'></script>
 </body>
 </html>

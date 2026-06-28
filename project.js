@@ -1,0 +1,69 @@
+let title = document.getElementById('title') ;
+let price  = document.getElementById('price') ;
+let taxes  = document.getElementById('taxes') ;
+let ads  = document.getElementById('ads') ;
+let discount  = document.getElementById('discount') ;
+let total  = document.getElementById('total') ;
+let count  = document.getElementById('count') ;
+let category  = document.getElementById('category') ;
+let creat  = document.getElementById('creat') ;
+
+
+//get the total
+function getTotale() {
+    if(price.value != ''){
+
+    let result  = (+price.value + +taxes.value + +ads.value) - +discount.value ;
+    total.innerHTML = result ;
+    total.style.background = 'rgb(0, 121, 40)' ;
+    }else {
+    total.style.background = 'rgb(109, 0, 0)' ;
+    }
+}
+
+//creat a product and save in the localstorage
+let product ;
+
+if(localStorage.product != null) {
+    product = JSON.parse(localStorage.product) ;
+}else {
+    product = [] ;
+}
+
+creat.onclick = function() {
+
+    let newPro = {
+        title:title.value ,
+        price:price.value ,
+        taxes:taxes.value ,
+        ads:ads.value ,
+        discount:discount.value ,
+        total:total.innerHTML , 
+        count:count.value ,
+        category : category.value ,
+    }
+
+    product.push(newPro) ;
+    localStorage.setItem('product' , JSON.stringify(product)) ;
+    clearData() ;
+}
+
+//clear the input
+function clearData() {
+    title.value = '' ;
+    price.value = '' ;
+    taxes.value = '' ;
+    ads.value = '' ;
+    discount.value = '' ;
+    total.innerHTML = '' ;
+    count.value = '' ;
+    category.value = '' ;
+
+}
+
+//read 
+//count (nbr of prouct)
+//delete
+//update
+//search
+//clean data 
