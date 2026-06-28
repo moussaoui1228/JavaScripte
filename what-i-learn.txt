@@ -330,6 +330,8 @@ localStorage.clear ;
 //the localeStorage and the sessi,Storage are identical in everything only in one thing 
 the localeStorage stores forever and the sessionStorage stores until you close the tab 
 
-//CRUDS(creat read  update delete search  )
+//CRUDS(creat read  update delete search  ) Project 
+--you can convert any string into a number by adding the +before the number 
+
 
  
