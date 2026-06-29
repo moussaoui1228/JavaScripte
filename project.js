@@ -7,7 +7,8 @@ let total  = document.getElementById('total') ;
 let count  = document.getElementById('count') ;
 let category  = document.getElementById('category') ;
 let creat  = document.getElementById('creat') ;
-
+let mood = 'create' ;
+let tem ;
 
 //get the total
 function getTotale() {
@@ -31,7 +32,6 @@ if(localStorage.product != null) {
 }
 
 creat.onclick = function() {
-
     let newPro = {
         title:title.value ,
         price:price.value ,
@@ -43,13 +43,23 @@ creat.onclick = function() {
         category : category.value ,
     }
 
-    for (let j = 0 ; j < count.value ; j++) {
-        product.push(newPro) ;
+    if(mood === 'create'){
+            for (let j = 0 ; j < count.value ; j++) {
+            product.push(newPro) ;
+        } 
+    }else {
+         product[tem] = newPro ;
+         mood='create' ;
+         creat.innerHTML ='creat' ;
+         count.style.display = 'block' ;
+         clearData() ;
     }
+
 
     localStorage.setItem('product' , JSON.stringify(product)) ;
     showData();
     clearData() ;
+    getTotale();
 }
 
 //clear the input
@@ -65,7 +75,7 @@ function clearData() {
 
 }
 
-//read 
+//read  
 function showData() {
     let table ='' ;
     for(let i = 0 ; i < product.length ; i++) {
@@ -79,7 +89,7 @@ function showData() {
                     <td>${product[i].discount}</td>
                     <td>${product[i].total}</td>
                     <td>${product[i].category}</td>
-                    <td><button id="update">update</button></td>
+                    <td><button onclick='updateData(${i})' id="update">update</button></td>
                     <td><button onclick='deleteData(${i})' id="delete">delete</button></td>
                 </tr>`
     }
@@ -94,9 +104,8 @@ let btnDeleteAll = document.getElementById('deleteAll') ;
         }else{
             btnDeleteAll.innerHTML = '' ;
         }
-
 }
-showData() ;
+showData() ; //so it shows the table always 
 
 
 
@@ -114,5 +123,23 @@ function deleteAll() {
     showData() ;
 }
 //update
+function updateData(i) {
+    title.value = product[i].title ;
+    price.value = product[i].price ;
+    taxes.value = product[i].taxes ;
+    ads.value = product[i].ads ;
+    discount.value = product[i].discount ;
+    category.value = product[i].category ;
+    getTotale() ;
+    count.style.display ='none' ;
+    creat.innerHTML = 'update' ;
+    mood = 'update' ;
+    tem = i ;
+    scroll({
+        top : 0 ,
+        behavior : 'smooth' ,
+    })
+}
+
 //search
 //clean data 
