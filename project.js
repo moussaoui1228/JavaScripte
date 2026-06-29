@@ -87,6 +87,8 @@ document.getElementById('tbody').innerHTML = table ;
 
 
 //count (nbr of prouct)
+
+
 //delete
 //update
 //search
