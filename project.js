@@ -62,6 +62,30 @@ function clearData() {
 }
 
 //read 
+function showData() {
+    let table ='' ;
+    for(let i = 0 ; i < product.length ; i++) {
+        table = table + `       
+                 <tr>
+                    <td>${i}</td>
+                    <td>${product[i].title}</td>
+                    <td>${product[i].price}</td>
+                    <td>${product[i].taxes}</td>
+                    <td>${product[i].ads}</td>
+                    <td>${product[i].discount}</td>
+                    <td>${product[i].total}</td>
+                    <td>${product[i].category}</td>
+                    <td><button id="update">update</button></td>
+                    <td><button id="delete">delete</button></td>
+                </tr>`
+    }
+document.getElementById('tbody').innerHTML = table ;
+
+}
+
+    showData() ;
+
+
 //count (nbr of prouct)
 //delete
 //update
