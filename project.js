@@ -81,7 +81,19 @@ function showData() {
                 </tr>`
     }
 document.getElementById('tbody').innerHTML = table ;
+
+let btnDeleteAll = document.getElementById('deleteAll') ;
+
+        if(product.length > 0){
+            btnDeleteAll.innerHTML = `
+            <button onclick="deleteAll()">delete All</button>
+            `
+        }else{
+            btnDeleteAll.innerHTML = '' ;
+        }
+
 }
+
 showData() ;
 
 //count (nbr of prouct)
@@ -91,6 +103,12 @@ showData() ;
 function deleteData(i) {
     product.splice(i,1) ;
     localStorage.product = JSON.stringify(product) ;
+    showData() ;
+}
+
+function deleteAll() {
+    localStorage.clear() ;
+    product.splice(0) ; //from the 0 until the end of the array
     showData() ;
 }
 //update
