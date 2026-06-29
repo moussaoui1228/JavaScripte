@@ -43,7 +43,10 @@ creat.onclick = function() {
         category : category.value ,
     }
 
-    product.push(newPro) ;
+    for (let j = 0 ; j < count.value ; j++) {
+        product.push(newPro) ;
+    }
+
     localStorage.setItem('product' , JSON.stringify(product)) ;
     showData();
     clearData() ;
@@ -86,17 +89,15 @@ let btnDeleteAll = document.getElementById('deleteAll') ;
 
         if(product.length > 0){
             btnDeleteAll.innerHTML = `
-            <button onclick="deleteAll()">delete All</button>
+            <button onclick="deleteAll()">delete All(${product.length})</button>
             `
         }else{
             btnDeleteAll.innerHTML = '' ;
         }
 
 }
-
 showData() ;
 
-//count (nbr of prouct)
 
 
 //delete
@@ -106,6 +107,7 @@ function deleteData(i) {
     showData() ;
 }
 
+//delete all
 function deleteAll() {
     localStorage.clear() ;
     product.splice(0) ; //from the 0 until the end of the array
