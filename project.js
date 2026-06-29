@@ -152,12 +152,11 @@ function getSearchMood(id) {
 
     if (id == 'searchtitle') {
         searchMood ='title' ;
-        search.placeholder = 'Search By Title' ;
 
     }else {
          searchMood ='category' ;
-         search.placeholder = 'Search By Category' ;
     }
+    search.placeholder = 'Search By ' + searchMood ;
     search.focus() ; 
     search.value = '' ;
     showData() ;
@@ -166,9 +165,8 @@ function getSearchMood(id) {
 
 function searchData(value) {
     let table ='' ;
-    if (searchMood == 'title'){
-        for (let i = 0 ; i < product.length ; i++){
-
+    for (let i = 0 ; i < product.length ; i++){
+        if (searchMood == 'title'){
             if(product[i].title.includes(value.toLowerCase())){
             table = table + `       
                  <tr>
@@ -184,12 +182,7 @@ function searchData(value) {
                     <td><button onclick='deleteData(${i})' id="delete">delete</button></td>
                 </tr>`
             }
-        }
-
-    }else{
-
-        for (let i = 0 ; i < product.length ; i++){
-
+        }else{
             if(product[i].category.includes(value.toLowerCase())){
             table = table + `       
                  <tr>
@@ -205,9 +198,8 @@ function searchData(value) {
                     <td><button onclick='deleteData(${i})' id="delete">delete</button></td>
                 </tr>`
             }
-        }
-
     }
+}
 document.getElementById('tbody').innerHTML = table ;
 
 }
