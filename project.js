@@ -33,14 +33,14 @@ if(localStorage.product != null) {
 
 creat.onclick = function() {
     let newPro = {
-        title:title.value ,
+        title:title.value.toLowerCase(),
         price:price.value ,
         taxes:taxes.value ,
         ads:ads.value ,
         discount:discount.value ,
         total:total.innerHTML , 
         count:count.value ,
-        category : category.value ,
+        category : category.value.toLowerCase(),
     }
 
     if(mood === 'create'){
@@ -122,6 +122,8 @@ function deleteAll() {
     product.splice(0) ; //from the 0 until the end of the array
     showData() ;
 }
+
+
 //update
 function updateData(i) {
     title.value = product[i].title ;
@@ -142,4 +144,74 @@ function updateData(i) {
 }
 
 //search
+let searchMood ='title' ;
+
+function getSearchMood(id) {
+
+    let search = document.getElementById('search') ;
+
+    if (id == 'searchtitle') {
+        searchMood ='title' ;
+        search.placeholder = 'Search By Title' ;
+
+    }else {
+         searchMood ='category' ;
+         search.placeholder = 'Search By Category' ;
+    }
+    search.focus() ; 
+    search.value = '' ;
+    showData() ;
+}
+
+
+function searchData(value) {
+    let table ='' ;
+    if (searchMood == 'title'){
+        for (let i = 0 ; i < product.length ; i++){
+
+            if(product[i].title.includes(value.toLowerCase())){
+            table = table + `       
+                 <tr>
+                    <td>${i}</td>
+                    <td>${product[i].title}</td>
+                    <td>${product[i].price}</td>
+                    <td>${product[i].taxes}</td>
+                    <td>${product[i].ads}</td>
+                    <td>${product[i].discount}</td>
+                    <td>${product[i].total}</td>
+                    <td>${product[i].category}</td>
+                    <td><button onclick='updateData(${i})' id="update">update</button></td>
+                    <td><button onclick='deleteData(${i})' id="delete">delete</button></td>
+                </tr>`
+            }
+        }
+
+    }else{
+
+        for (let i = 0 ; i < product.length ; i++){
+
+            if(product[i].category.includes(value.toLowerCase())){
+            table = table + `       
+                 <tr>
+                    <td>${i}</td>
+                    <td>${product[i].title}</td>
+                    <td>${product[i].price}</td>
+                    <td>${product[i].taxes}</td>
+                    <td>${product[i].ads}</td>
+                    <td>${product[i].discount}</td>
+                    <td>${product[i].total}</td>
+                    <td>${product[i].category}</td>
+                    <td><button onclick='updateData(${i})' id="update">update</button></td>
+                    <td><button onclick='deleteData(${i})' id="delete">delete</button></td>
+                </tr>`
+            }
+        }
+
+    }
+document.getElementById('tbody').innerHTML = table ;
+
+}
+
+
+
 //clean data 

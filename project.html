@@ -36,12 +36,11 @@
 
         <div class="outputs">
             <div class="searchBlock">
-            <input type="text" id="search" placeholder="Search">
+            <input onkeyup="searchData(this.value)" type="text" id="search" placeholder="Search">
 
             <div class="btnsearch">
-                <button id="searchtitle">Search By Title</button>
-                <button id="searchcategory">Search By Category</button>
-
+                <button  onclick='getSearchMood(this.id)' id="searchtitle">Search By Title</button>
+                <button  onclick='getSearchMood(this.id)' id="searchcategory">Search By Category</button>
             </div>
         </div>
         <div id="deleteAll"> </div>
