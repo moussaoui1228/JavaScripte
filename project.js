@@ -22,7 +22,7 @@ function getTotale() {
 }
 
 //creat a product and save in the localstorage
-let product ;
+let product;
 
 if(localStorage.product != null) {
     product = JSON.parse(localStorage.product) ;
@@ -45,6 +45,7 @@ creat.onclick = function() {
 
     product.push(newPro) ;
     localStorage.setItem('product' , JSON.stringify(product)) ;
+    showData();
     clearData() ;
 }
 
@@ -76,20 +77,22 @@ function showData() {
                     <td>${product[i].total}</td>
                     <td>${product[i].category}</td>
                     <td><button id="update">update</button></td>
-                    <td><button id="delete">delete</button></td>
+                    <td><button onclick='deleteData(${i})' id="delete">delete</button></td>
                 </tr>`
     }
 document.getElementById('tbody').innerHTML = table ;
-
 }
-
-    showData() ;
-
+showData() ;
 
 //count (nbr of prouct)
 
 
 //delete
+function deleteData(i) {
+    product.splice(i,1) ;
+    localStorage.product = JSON.stringify(product) ;
+    showData() ;
+}
 //update
 //search
 //clean data 
