@@ -43,10 +43,19 @@ creat.onclick = function() {
         category : category.value.toLowerCase(),
     }
 
-    if(mood === 'create'){
-            for (let j = 0 ; j < count.value ; j++) {
-            product.push(newPro) ;
-        } 
+    if(title.value != '' && price.value != '' && category.value != '' && count.value < 100){
+            if(mood === 'create')
+    {
+                if(count.value > 1)
+                {
+                for (let j = 0 ; j < count.value ; j++){
+                    product.push(newPro) ;   
+                    }
+                }else{
+                    product.push(newPro) ;   
+                } 
+            clearData() ;
+   
     }else {
          product[tem] = newPro ;
          mood='create' ;
@@ -54,11 +63,12 @@ creat.onclick = function() {
          count.style.display = 'block' ;
          clearData() ;
     }
+    }
+
 
 
     localStorage.setItem('product' , JSON.stringify(product)) ;
     showData();
-    clearData() ;
     getTotale();
 }
 
@@ -81,7 +91,7 @@ function showData() {
     for(let i = 0 ; i < product.length ; i++) {
         table = table + `       
                  <tr>
-                    <td>${i}</td>
+                    <td>${i + 1}</td>
                     <td>${product[i].title}</td>
                     <td>${product[i].price}</td>
                     <td>${product[i].taxes}</td>
@@ -204,6 +214,6 @@ document.getElementById('tbody').innerHTML = table ;
 
 }
 
-
-
-//clean data 
+//clean data
+  // entering the title the price and hte category are obligatoire 
+  //not cleaning the data until th eproduct is created 
